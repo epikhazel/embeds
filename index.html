@@ -1,122 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Discord Embed Preview</title>
-  <style>
-    body {
-      background: #2b2d31;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      display: flex;
-      justify-content: center;
-      padding: 40px;
-      color: #dbdee1;
-    }
+<meta charset="UTF-8">
+<title>My Discord Embed Page</title>
 
-    .embed {
-      display: flex;
-      background: #313338;
-      border-left: 4px solid #5865f2; /* EMBED COLOR */
-      border-radius: 4px;
-      max-width: 520px;
-      padding: 12px 16px;
-      gap: 12px;
-    }
+<!-- Basic OG tags for Discord -->
+<meta property="og:title" content="Embed Title Here">
+<meta property="og:description" content="This is the description of the embed. You can put multiple lines here.">
+<meta property="og:image" content="https://placehold.co/600x300.png">
+<meta property="og:url" content="https://yourusername.github.io/your-repo/">
+<meta property="og:type" content="website">
 
-    .embed-content {
-      flex: 1;
-    }
+<!-- Optional Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Embed Title Here">
+<meta name="twitter:description" content="This is the description of the embed.">
+<meta name="twitter:image" content="https://placehold.co/600x300.png">
 
-    .author {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .author img {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-    }
-
-    .title {
-      color: #00a8fc;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .description {
-      font-size: 14px;
-      line-height: 1.4;
-      white-space: pre-line;
-    }
-
-    .image {
-      margin-top: 10px;
-    }
-
-    .image img {
-      max-width: 100%;
-      border-radius: 4px;
-    }
-
-    .footer {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      color: #b5bac1;
-      margin-top: 10px;
-    }
-
-    .footer img {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-    }
-  </style>
+<style>
+body { font-family: sans-serif; background: #2b2d31; color: #eee; text-align: center; padding: 50px; }
+</style>
 </head>
 <body>
-
-  <!-- DISCORD EMBED -->
-  <div class="embed">
-
-    <div class="embed-content">
-
-      <!-- AUTHOR -->
-      <div class="author">
-        <img src="https://cdn.discordapp.com/embed/avatars/0.png">
-        <span>Author Name</span>
-      </div>
-
-      <!-- TITLE -->
-      <div class="title">Embed Title</div>
-
-      <!-- DESCRIPTION -->
-      <div class="description">
-This is the embed description.
-You can use
-multiple lines
-just like Discord.
-      </div>
-
-      <!-- IMAGE (optional) -->
-      <div class="image">
-        <img src="https://placehold.co/500x250">
-      </div>
-
-      <!-- FOOTER -->
-      <div class="footer">
-        <img src="https://cdn.discordapp.com/embed/avatars/1.png">
-        <span>Footer text • Today at 12:00 PM</span>
-      </div>
-
-    </div>
-
-  </div>
-
+<h1>This page embeds in Discord!</h1>
+<p>When you paste this link in Discord, it will show a preview using the metadata above.</p>
+<img src="https://placehold.co/600x300.png" alt="Embed image" style="max-width:100%;">
 </body>
 </html>
